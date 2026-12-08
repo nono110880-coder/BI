@@ -284,7 +284,7 @@
                     <td><code>password123</code></td>
                   </tr>
                   <tr>
-                    <td><span class="badge bg-indigo-subtle text-indigo">Auditor (Pengawas)</span></td>
+                    <td><span class="badge" style="background-color: #e0e7ff; color: #3730a3;">Auditor (Pengawas)</span></td>
                     <td><code>sri.wahyuni</code></td>
                     <td><code>password123</code></td>
                   </tr>
